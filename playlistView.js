@@ -1,4 +1,4 @@
-import { createMoviePoster } from "./moviecard.js";
+import { createMoviePoster } from "./movieCard.js";
 import { getSaveIds } from "./playlist.js";
 
 const wrapper = document.getElementById("wrapper");
