@@ -1,4 +1,4 @@
-import { createMoviePoster } from "./moviecard.js";
+import { createMoviePoster } from "./movieCard.js";
 
 export function groupMoviesByGenre(array) {
   const categories = {};
