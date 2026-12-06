@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <link rel="shortcut icon" href="icon" type="image/x-icon" />
+
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <title>MovieS</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="nav container">
+        <a href="index.html" class="logo">Movie <span>S</span></a>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="search"
+            placeholder="Search movie"
+            aria-label="Search movies"
+          />
+
+          <i class="bx bx-search"></i>
+
+          <button type="button" id="clear" aria-label="Clear search" hidden>
+            ×
+          </button>
+        </div>
+
+        <select id="genreFilter" aria-label="Filter movies by genre">
+          <option value="all">All Genres</option>
+          <option value="Action">Action</option>
+          <option value="Comedy">Comedy</option>
+          <option value="Drama">Drama</option>
+          <option value="Horror">Horror</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+        </select>
+
+        <a href="#" class="user">
+          <img src="icon/1710676376180.jpg" alt="Profile" class="user-img" />
+        </a>
+
+        <div class="navbar">
+          <a href="#home" class="nav-link nav-active" id="viewHome">
+            <i class="bx bx-home"></i>
+            <span class="nav-link-title">Home</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="bx bxs-hot"></i>
+            <span class="nav-link-title">Trending</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="bx bx-compass"></i>
+            <span class="nav-link-title">Explore</span>
+          </a>
+
+          <a href="#" class="nav-link">
+            <i class="bx bx-tv"></i>
+            <span class="nav-link-title">Movies</span>
+          </a>
+
+          <a href="#" class="nav-link" id="viewPlaylist">
+            <i class="bx bx-heart"></i>
+            <span class="nav-link-title">My List</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper" id="swiperWrapper"></div>
+
+        <div class="swiper-pagination"></div>
+
+        <button type="button" id="autoplayBtn" aria-label="Pause autoplay">
+          <i class="bx bx-pause"></i>
+        </button>
+      </div>
+    </section>
+
+    <div id="wrapper"></div>
+
+    <div id="popUp">
+      <div id="modalBox">
+        <button id="close" type="button">Close</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
